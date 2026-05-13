@@ -1,0 +1,173 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f1ea;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header{
+    background-color: #8b0000;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* MENU */
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #ffd700;
+}
+
+/* SECTIONS */
+section{
+    padding: 50px 10%;
+}
+
+section h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #8b0000;
+    text-align: center;
+}
+
+/* HISTÓRIA */
+#historia p{
+    margin-bottom: 20px;
+    text-align: justify;
+    font-size: 18px;
+}
+
+/* MENU DOS PRATOS */
+article{
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+article h3{
+    font-size: 28px;
+    color: #8b0000;
+    margin-bottom: 15px;
+}
+
+article img{
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+article p{
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/* INPUT FILE */
+input[type="file"]{
+    padding: 10px;
+    border: 2px dashed #8b0000;
+    border-radius: 10px;
+    background-color: #fff8f0;
+    cursor: pointer;
+}
+
+/* GALERIA */
+#galeria{
+    text-align: center;
+}
+
+#galeria img{
+    width: 350px;
+    height: 240px;
+    object-fit: cover;
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2{
+    margin-bottom: 20px;
+    color: #ffd700;
+}
+
+footer p{
+    margin-bottom: 10px;
+}
+
+/* LINHA */
+hr{
+    border: none;
+    height: 2px;
+    background-color: #ddd;
+    width: 80%;
+    margin: auto;
+}
+
+/* RESPONSIVO */
+@media(max-width: 768px){
+
+    header h1{
+        font-size: 32px;
+    }
+
+    section{
+        padding: 30px 5%;
+    }
+
+    article img,
+    #galeria img{
+        width: 100%;
+        height: auto;
+    }
+
+    nav ul li{
+        display: block;
+        margin: 10px 0;
+    }
+}
